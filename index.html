@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wayfinding Phase II: Capital Project Alignment Survey</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom focus styles for better accessibility */
+        input:focus-visible, textarea:focus-visible, button:focus-visible {
+            outline: 2px solid #3b82f6;
+            outline-offset: 2px;
+        }
+        .section-title {
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            margin-top: 2rem;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1f2937;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <div class="container mx-auto max-w-4xl p-4 sm:p-8">
+        <div class="bg-white p-6 sm:p-10 rounded-2xl shadow-lg">
+
+            <!-- Header -->
+            <div class="text-center mb-8">
+                <h1 class="text-2xl sm:text-3xl font-bold text-gray-800">Wayfinding Phase II: Capital Project Alignment Survey</h1>
+                <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+                    This survey is part of our process to create efficiencies and ensure consistency across SFO. The Wayfinding Phase 2 Program is here to support your capital project by providing centralized expertise, standards, and resources. Your input will help us create a "win-win" scenario. Thank you for your time!
+                </p>
+            </div>
+
+            <form id="alignmentSurveyForm">
+                <!-- Section 1: Project & Contact Information -->
+                <h2 class="section-title">1. Project & Contact Information</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="projectName" class="block text-sm font-medium text-gray-700">Your Project Name:</label>
+                        <input type="text" id="projectName" name="projectName" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" placeholder="Enter project name" required>
+                    </div>
+                     <div>
+                        <label for="projectLocation" class="block text-sm font-medium text-gray-700">Project Location(s):</label>
+                        <input type="text" id="projectLocation" name="projectLocation" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" placeholder="e.g., Terminal 3, AirTrain Stations">
+                    </div>
+                    <div>
+                        <label for="nameAndRole" class="block text-sm font-medium text-gray-700">Your Name & Role:</label>
+                        <input type="text" id="nameAndRole" name="nameAndRole" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" placeholder="Enter name and role" required>
+                    </div>
+                    <div>
+                        <label for="sfoPm" class="block text-sm font-medium text-gray-700">SFO Project Manager:</label>
+                        <input type="text" id="sfoPm" name="sfoPm" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" placeholder="Enter SFO PM name">
+                    </div>
+                </div>
+                 <div class="mt-6">
+                    <label for="projectDescription" class="block text-sm font-medium text-gray-700">Brief Project Description:</label>
+                    <textarea id="projectDescription" name="projectDescription" rows="3" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" placeholder="Briefly describe the project's main goals..."></textarea>
+                </div>
+
+
+                <!-- Section 2: Wayfinding Scope & Project Status -->
+                <h2 class="section-title">2. Wayfinding Scope & Project Status</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+                    <fieldset>
+                        <legend class="text-base font-medium text-gray-900 mb-2">A. What is your project's Wayfinding Scope? <span class="text-sm text-gray-500">(Check all that apply)</span></legend>
+                        <div class="space-y-2">
+                            <div class="flex items-center"><input id="scopeStatic" name="scope" value="Static Signage" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="scopeStatic" class="ml-3 text-sm text-gray-700">Static Signage</label></div>
+                            <div class="flex items-center"><input id="scopeDigital" name="scope" value="Digital Displays / EVIDs" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="scopeDigital" class="ml-3 text-sm text-gray-700">Digital Displays / EVIDs</label></div>
+                            <div class="flex items-center"><input id="scopeAirtrain" name="scope" value="AirTrain Station" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="scopeAirtrain" class="ml-3 text-sm text-gray-700">AirTrain Station Signage</label></div>
+                            <div class="flex items-center"><input id="scopeCurbside" name="scope" value="Curbside" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="scopeCurbside" class="ml-3 text-sm text-gray-700">Curbside Signage</label></div>
+                            <div class="flex items-center"><input id="scopeGarage" name="scope" value="Garage/Rental Car" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="scopeGarage" class="ml-3 text-sm text-gray-700">Garage / Rental Car Center</label></div>
+                            <div class="flex items-center"><input id="scopeNone" name="scope" value="None" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="scopeNone" class="ml-3 text-sm text-gray-700">None / Not Applicable</label></div>
+                            <div class="flex items-center"><input id="scopeOther" name="scope" value="Other" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="scopeOther" class="ml-3 text-sm text-gray-700">Other:</label><input type="text" name="scopeOtherText" class="ml-2 flex-grow rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"></div>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend class="text-base font-medium text-gray-900 mb-2">B. What is the current status of your project?</legend>
+                        <div class="space-y-2">
+                            <div class="flex items-center"><input id="statusProgramming" name="projectStatus" value="Programming (BOI)" type="radio" class="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="statusProgramming" class="ml-3 block text-sm text-gray-700">Programming (BOI)</label></div>
+                            <div class="flex items-center"><input id="statusConcept" name="projectStatus" value="Concept / SD" type="radio" class="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="statusConcept" class="ml-3 block text-sm text-gray-700">Concept / SD</label></div>
+                            <div class="flex items-center"><input id="statusDD" name="projectStatus" value="Design Development (DD)" type="radio" class="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="statusDD" class="ml-3 block text-sm text-gray-700">Design Development (DD)</label></div>
+                            <div class="flex items-center"><input id="statusCD" name="projectStatus" value="Construction Docs (CD)" type="radio" class="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="statusCD" class="ml-3 block text-sm text-gray-700">Construction Docs (CD)</label></div>
+                            <div class="flex items-center"><input id="statusProcurement" name="projectStatus" value="Procurement" type="radio" class="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="statusProcurement" class="ml-3 block text-sm text-gray-700">Procurement</label></div>
+                            <div class="flex items-center"><input id="statusCA" name="projectStatus" value="Construction Admin (CA)" type="radio" class="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="statusCA" class="ml-3 block text-sm text-gray-700">Construction Admin (CA)</label></div>
+                            <div class="flex items-center"><input id="statusCommissioning" name="projectStatus" value="Commissioning / Closeout" type="radio" class="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="statusCommissioning" class="ml-3 block text-sm text-gray-700">Commissioning / Closeout</label></div>
+                            <div class="flex items-center"><input id="statusOperational" name="projectStatus" value="Operational" type="radio" class="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"><label for="statusOperational" class="ml-3 block text-sm text-gray-700">Operational</label></div>
+                        </div>
+                    </fieldset>
+                </div>
+
+                <!-- Section 3: Key Information & Needs -->
+                <h2 class="section-title">3. Key Information & Needs</h2>
+                <div class="space-y-6">
+                    <div>
+                        <label for="requirements" class="block text-base font-medium text-gray-900">A. What are the most significant requirements or opportunities related to wayfinding for your project?</label>
+                        <textarea id="requirements" name="requirements" rows="3" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" placeholder="e.g., Integration with new technology, specific passenger flow needs, opportunities for cost savings..."></textarea>
+                    </div>
+                    <div>
+                        <label for="needs" class="block text-base font-medium text-gray-900">B. What do you need from the Wayfinding Program team to help your project succeed (if anything)?</label>
+                        <textarea id="needs" name="needs" rows="3" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" placeholder="e.g., Clarification on standards, review of drawings, support with stakeholder coordination..."></textarea>
+                    </div>
+                    <div>
+                        <label for="contact" class="block text-base font-medium text-gray-900">C. Who is your team's primary Point of Contact for Wayfinding?</label>
+                        <input type="text" id="contact" name="contact" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" placeholder="Name and Email">
+                    </div>
+                </div>
+
+                <!-- Submission -->
+                <div class="mt-10 pt-6 border-t border-gray-200 text-center">
+                    <div class="text-sm text-gray-600 mb-4 bg-blue-50 p-3 rounded-lg">
+                        <p><span class="font-bold">Please Note:</span> Clicking "Submit" will open a new window in your default email client (e.g., Outlook, Apple Mail).</p>
+                        <p>You must press <span class="font-bold">"Send"</span> in that new window to submit the survey to the Wayfinding Phase 2 team.</p>
+                    </div>
+                    <button type="submit" class="inline-flex justify-center rounded-md border border-transparent bg-indigo-600 py-2 px-6 text-sm font-medium text-white shadow-sm hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">Submit Survey</button>
+                </div>
+            </form>
+            
+            <!-- Submission Confirmation Message -->
+            <div id="confirmationMessage" class="hidden mt-8 p-4 bg-green-100 border border-green-400 text-green-700 rounded-lg text-center">
+                <p class="font-bold">Thank you!</p>
+                <p>Your input is crucial for us. Please check your email client to send the survey.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('alignmentSurveyForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const form = event.target;
+            const formData = new FormData(form);
+            
+            // Get submitter name and project name for the subject line
+            const submitterName = formData.get('nameAndRole') || 'N/A';
+            const projectName = formData.get('projectName') || 'Unnamed Project';
+            
+            let mailBody = "A new Capital Project Alignment Survey has been submitted.\n\n--- DETAILS ---\n\n";
+
+            // Section 1
+            mailBody += `1. PROJECT & CONTACT INFORMATION\n`;
+            mailBody += `   Project Name: ${formData.get('projectName') || 'N/A'}\n`;
+            mailBody += `   Project Location: ${formData.get('projectLocation') || 'N/A'}\n`;
+            mailBody += `   Submitted By: ${formData.get('nameAndRole') || 'N/A'}\n`;
+            mailBody += `   SFO Project Manager: ${formData.get('sfoPm') || 'N/A'}\n`;
+            mailBody += `   Project Description: ${formData.get('projectDescription') || 'N/A'}\n\n`;
+
+            // Section 2
+            mailBody += `2. WAYFINDING SCOPE & PROJECT STATUS\n`;
+            const scopes = formData.getAll('scope');
+            let scopeText = scopes.length > 0 ? scopes.join(', ') : 'N/A';
+            if (scopes.includes('Other')) {
+                scopeText += ` (Specified: ${formData.get('scopeOtherText') || 'N/A'})`;
+            }
+            mailBody += `   Wayfinding Scope: ${scopeText}\n`;
+            mailBody += `   Project Status: ${formData.get('projectStatus') || 'N/A'}\n\n`;
+            
+            // Section 3
+            mailBody += `3. KEY INFORMATION & NEEDS\n`;
+            mailBody += `   A. Significant Requirements/Opportunities:\n   ${formData.get('requirements') || 'N/A'}\n\n`;
+            mailBody += `   B. Needs from Wayfinding Program:\n   ${formData.get('needs') || 'N/A'}\n\n`;
+            mailBody += `   C. Team's Primary Wayfinding Contact:\n   ${formData.get('contact') || 'N/A'}\n`;
+            
+            // Construct mailto link
+            const recipients = 'lsosna@hollinsconsult.com,sandy.wan.asl@sfoconsultant.com,karla.flemmings.asl@sfoconsultant.com,uzoma.idah.hol@sfoconsultant.com';
+            const subject = `Capital Project Survey: ${projectName} - ${submitterName}`;
+            const mailtoLink = `mailto:${recipients}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(mailBody)}`;
+
+            window.location.href = mailtoLink;
+
+            setTimeout(() => {
+                form.style.display = 'none';
+                document.getElementById('confirmationMessage').style.display = 'block';
+                window.scrollTo(0, 0);
+            }, 500);
+        });
+    </script>
+
+</body>
+</html>
+
